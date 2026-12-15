@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1500&color=A1A1AA&center=true&vCenter=true&width=750&lines=There+was+something+'bout+you+that+now+I+can't+remember...;Building+resilient+backends%2C+clean+UIs%2C+and+solid+networks.;IT+Operations+%7C+Full-Stack+Web+Developer+%7C+Medan%2C+Indonesia" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1500&color=A1A1AA&center=true&vCenter=true&width=900&lines=There+was+something+'bout+you+that+now+I+can't+remember...;Building+resilient+backends%2C+clean+UIs%2C+and+solid+networks.;IT+Operations+%7C+Full-Stack+Web+Developer+%7C+Medan%2C+Indonesia" alt="Typing SVG" />
 </div>
 
 ---
